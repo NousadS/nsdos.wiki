@@ -12,7 +12,7 @@ Additionally, this site is my portfolio, showcasing my skills in web development
 
 |              Header               |               Description               |
 |              :----:               |               :----------               |
-| [Specifications](/Specifications) | About filesystem, session and image     |
+| [[Specifications|Specifications]] | About filesystem, session and image     |
 
 ## Feedback, Contributions, Troubleshooting
 

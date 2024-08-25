@@ -1,6 +1,6 @@
 # NS-DOS Specifications
 
-> [⇒ Home]()
+> [⇒ Home](Home)
 
 |       Specification       |   Version   |      Code Name      |               Link                |
 |       :-----------:       |   :-----:   |      :-------:      |               :--:                |
@@ -329,4 +329,4 @@
 
 <br>
 
-> [⇒ Home]()
+> [⇒ Home](Home)

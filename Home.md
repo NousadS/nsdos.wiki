@@ -6,7 +6,7 @@ Built in JavaScript, this project runs independently and not requires installati
 
 Additionally, this site is my portfolio, showcasing my skills in web development and emulation projects.
 
-> **Simply open the webpage and start using it!**
+> **Simply open the webpage and start using it!** [⇒ NS-DOS](https://nousad.vercel.app/)
 
 ## Navigation
 

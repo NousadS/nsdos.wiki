@@ -12,7 +12,7 @@ Additionally, this site is my portfolio, showcasing my skills in web development
 
 |              Header               |               Description               |
 |              :----:               |               :----------               |
-| [Specifications](Specifications)[[Link Text|WikiPage]] | About filesystem, session and image     |
+| [⇒ Specifications](Specifications)  | About filesystem, session and image     |
 
 ## Feedback, Contributions, Troubleshooting
 
@@ -20,4 +20,4 @@ I welcome **feedback** and **contributions**!
 
 If you have ideas for new features or want to report a bug <sub>*please no :(*</sub>
 
- ⇒ [GitHub Issues](https://github.com/NousadS/nsdos/issues).
+[⇒ GitHub Issues](https://github.com/NousadS/nsdos/issues).
